@@ -14,8 +14,8 @@ export const getPlacesData = async (sw, ne, type, rating) => {
                 tr_longitude: ne.lng,
               },
               headers: {
-                'x-rapidapi-host': 'travel-advisor.p.rapidapi.com',
-                'x-rapidapi-key': '624d1215fdmsh6fd166c33c46c4cp11e9eajsn596c171ff917'
+                'x-rapidapi-host': '',
+                'x-rapidapi-key': ''
               }
         });
 
